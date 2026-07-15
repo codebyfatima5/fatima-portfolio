@@ -64,7 +64,7 @@ function Contact() {
           <div>
 
             <h2 className="text-3xl font-bold text-white">
-              Let's Build Something Amazing 🚀
+              Let's Build Something Amazing 
             </h2>
 
             <p className="text-gray-400 mt-5 leading-8">
