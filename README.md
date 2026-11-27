@@ -1,16 +1,81 @@
-# React + Vite
+# Fatima Haider | Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Welcome to my personal portfolio! 
 
-Currently, two official plugins are available:
+This portfolio represents my journey as a Web Developer, showcasing my technical skills, projects, experience, education, and professional achievements.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+ **Live Website:** https://fatima-portfolio-eta.vercel.app/
 
-## React Compiler
+##  About the Project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The Personal Portfolio Website is designed to build my professional online presence and provide recruiters, clients, and fellow developers with an overview of my development skills and work.
 
-## Expanding the Oxlint configuration
+It highlights my experience, technical knowledge, completed projects, and contact information in one place.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+##  Features
+
+- Professional introduction (Hero Section)
+- About Me section
+- Education and Learning Journey
+- Experience and Internship Details
+- Technical Skills Showcase
+- Why Hire Me section
+- Projects Portfolio
+- Certifications and Badges
+- Resume Section
+- Contact Section
+
+##  Technologies & Tools
+
+- HTML5 – Website structure
+- CSS3 – Styling and layouts
+- JavaScript – Interactive functionality
+- Git & GitHub – Version control and source code management
+- Vercel – Deployment and hosting
+
+
+
+##  Project Sections
+
+| Section | Description |
+|---|---|
+| Hero | Introduction and professional headline |
+| About | Personal and professional background |
+| Journey | Educational and learning journey |
+| Experience | Work and internship experience |
+| Skills | Technical skills and expertise |
+| Projects | Completed development projects |
+| Certifications | Certificates and achievements |
+| Resume | Professional resume |
+| Contact | Contact and communication details |
+
+##  Live Demo
+
+Check out my portfolio:
+
+https://fatima-portfolio-eta.vercel.app/
+
+##  Project Goals
+
+- Establish a professional online presence.
+- Showcase web development skills.
+- Display practical projects and experience.
+- Connect with recruiters and potential clients.
+- Explore internship and career opportunities.
+
+##  Developer
+
+**Fatima Haider**
+
+Aspiring Frontend 
+
+- GitHub: https://github.com/codebyfatima5
+- Portfolio: https://fatima-portfolio-eta.vercel.app/
+
+##  License
+
+This project is created for personal portfolio and professional showcase purposes.
+
+---
+
+ If you like my portfolio, feel free to explore my projects and connect with me!
